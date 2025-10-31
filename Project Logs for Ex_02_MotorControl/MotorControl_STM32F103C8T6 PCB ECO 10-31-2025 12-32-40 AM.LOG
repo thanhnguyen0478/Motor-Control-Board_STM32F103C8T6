@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=BOOT0 Pin=R3.2-2
+Removed Pin From Net: NetName=BOOT0 Pin=SW1.2-1
+Removed Pin From Net: NetName=BOOT0 Pin=U1.2-44
+Change Net Name : Old Net Name=BOOT0 New Net Name=NRST
+Added Pin To Net: NetName=BOOT0 Pin=R3.2-2
+Added Pin To Net: NetName=BOOT0 Pin=SW1.2-1
+Added Pin To Net: NetName=BOOT0 Pin=U1.2-44
+Added Net: Name=BOOT0
+Added Member To Class: ClassName=U_[03]-RS232 Member=Component U2.3 74HC14D

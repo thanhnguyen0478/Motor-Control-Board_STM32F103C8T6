@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=UART2_TX Pin=U2.3-1
+Removed Pin From Net: NetName=NetU2.3_2 Pin=U2.3-2
+Removed Pin From Net: NetName=NetU2.3_2 Pin=U2.3-3
+Removed Pin From Net: NetName=NetR1.3_1 Pin=U2.3-4
+Removed Pin From Net: NetName=NetR1.3_1 Pin=U2.3-5
+Removed Pin From Net: NetName=NetLD1.3_1 Pin=U2.3-6
+Removed Pin From Net: NetName=GND Pin=U2.3-7
+Removed Pin From Net: NetName=NetLD2.3_1 Pin=U2.3-8
+Removed Pin From Net: NetName=NetR5.3_1 Pin=U2.3-9
+Removed Pin From Net: NetName=+3.3V Pin=U2.3-14
+Removed Member From Class: ClassName=U_[03]-RS232 Member=U3.3
+Change Component Designator: OldDesignator=U3.3 NewDesignator=U2.3
+Added Pin To Net: NetName=UART2_TX Pin=U2.3-1
+Added Pin To Net: NetName=NetU2.3_2 Pin=U2.3-2
+Added Pin To Net: NetName=NetU2.3_2 Pin=U2.3-3
+Added Pin To Net: NetName=NetR1.3_1 Pin=U2.3-4
+Added Pin To Net: NetName=NetR1.3_1 Pin=U2.3-5
+Added Pin To Net: NetName=NetLD1.3_1 Pin=U2.3-6
+Added Pin To Net: NetName=NetLD2.3_1 Pin=U2.3-8
+Added Pin To Net: NetName=NetR5.3_1 Pin=U2.3-9
+Change Net Name : Old Net Name=NetU3.3_10 New Net Name=NetU2.3_10

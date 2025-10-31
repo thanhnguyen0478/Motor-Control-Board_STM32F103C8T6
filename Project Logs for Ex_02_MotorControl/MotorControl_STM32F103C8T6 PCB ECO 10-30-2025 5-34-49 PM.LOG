@@ -1,0 +1,18 @@
+Change Component Footprint: Designator=C11.1 Old Footprint=CAP_ALUMINUM_D8 New Footprint=tu hoa 10mm
+Change Component Footprint: Designator=C12.1 Old Footprint=CAP_ALUMINUM_D8 New Footprint=tu hoa 10mm
+Change Component Comment : Designator=C11.1 Old Comment=470uF New Comment=470uF/50V
+Change Component Comment : Designator=C12.1 Old Comment=470uF New Comment=470uF/50V
+Change component parameters: Designator = "C11.1" ("C11.1"); Footprint = "CAP_ALUMINUM_D8"; UniqueID = "\TWYOCLSY\IJQTXCEN" ("\TWYOCLSY\IJQTXCEN")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH006866"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 470uF 50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C12.1" ("C12.1"); Footprint = "CAP_ALUMINUM_D8"; UniqueID = "\TWYOCLSY\NCKUSFKL" ("\TWYOCLSY\NCKUSFKL")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH006866"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 470uF 50V"; VariantName = "[No Variations]"
